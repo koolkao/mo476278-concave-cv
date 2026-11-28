@@ -1,0 +1,13 @@
+Build log: Lean v4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474 (the Left to Solve CI pin), build of a fresh clone of
+this repository (Mathlib already compiled; packages linked, nothing downloaded), 2026-11-28. The build went through our
+local compile gate (it waits while the machine is loaded); its status line is the first line below. The lake output is unedited.
+
+$ rm -rf .lake/build && lake build
+gate: load=145 waited=1809s freeGB=18 at 2026-11-28T04:06:32Z
+✔ [8706/8709] Built MO476278 (10s)
+ℹ [8708/8709] Built Check (8.1s)
+info: Check.lean:36:0: 'MO476278Check.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:37:0: 'MO476278Check.as_asked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:38:0: 'MO476278.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8709 jobs).
+exit code 0
