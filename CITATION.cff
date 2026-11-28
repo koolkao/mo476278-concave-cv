@@ -4,7 +4,7 @@ title: "MathOverflow 476278: (f(M) - E f(X)) / sd f(X) <= (M - E X) / sd X for e
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: software
 abstract: >-
   Answer to MathOverflow 476278. For f concave on an interval containing the values of X and an upper bound M of X,
