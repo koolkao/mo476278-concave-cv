@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+title: "MathOverflow 476278: (f(M) - E f(X)) / sd f(X) <= (M - E X) / sd X for every concave f, with a Lean proof"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    affiliation: Stanford University
+type: software
+abstract: >-
+  Answer to MathOverflow 476278. For f concave on an interval containing the values of X and an upper bound M of X,
+  (f(M) - E f(X)) / sd f(X) <= (M - E X) / sd X when both variances are positive, with equality iff f(X) is an
+  increasing affine function of X a.s. For non-decreasing f this is known from the Lorenz-order theory of
+  inequality-accentuating transformations (Fellman 1976; Jakobsson 1976; Kakwani 1977); the note gives an elementary
+  proof without monotonicity, the equality case, and a Lean 4 / Mathlib (v4.33.1) proof of the finitely supported
+  case (standard axioms). Preliminary version, refereed by Fable (Anthropic); written by Claude Code agents directed
+  by the author, who is responsible for the work.
+version: 0.1.0
+date-released: 2026-11-28
+license: Apache-2.0
+repository-code: "https://github.com/koolkao/mo476278-concave-cv"
+keywords: [inequality, concave function, coefficient of variation, Lorenz order, Lean 4, MathOverflow]
+references:
+  - type: generic
+    title: "Inequality involving concave monotonic function (MathOverflow question 476278)"
+    authors: [{name: Alireza Bakhtiari}]
+    url: "https://mathoverflow.net/questions/476278"
+  - type: article
+    title: "The effect of transformations of Lorenz curves"
+    authors: [{family-names: Fellman, given-names: Johan}]
+    journal: Econometrica
+    volume: 44
+    start: 823
+    end: 824
+    year: 1976
+    doi: 10.2307/1913450
+  - type: article
+    title: "On the measurement of the degree of progression"
+    authors: [{family-names: Jakobsson, given-names: Ulf}]
+    journal: "Journal of Public Economics"
+    volume: 5
+    start: 161
+    end: 168
+    year: 1976
+    doi: 10.1016/0047-2727(76)90066-9
+  - type: article
+    title: "Applications of Lorenz curves in economic analysis"
+    authors: [{family-names: Kakwani, given-names: Nanak C.}]
+    journal: Econometrica
+    volume: 45
+    start: 719
+    end: 727
+    year: 1977
+    doi: 10.2307/1911684

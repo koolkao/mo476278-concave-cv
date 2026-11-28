@@ -1,0 +1,43 @@
+{
+  "title": "MathOverflow 476278: (f(M) - E f(X)) / sd f(X) <= (M - E X) / sd X for every concave f, with a Lean proof",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "affiliation": "Stanford University"
+    }
+  ],
+  "description": "MathOverflow 476278 (A. Bakhtiari, 2024) asks whether (f(x_n) - E f(X)) / sd f(X) <= (x_n - E X) / sd X for f concave, non-decreasing and positive and X supported on 0 <= x_1 <= ... <= x_n. Answer: yes, and more generally for any f concave on an interval containing the values of X and an upper bound M of X (with M in place of x_n), when both variances are positive; equality holds iff f(X) = f(M) - k(M - X) a.s. for some k > 0. Monotonicity, positivity, a finite support and M in the support are not needed; concavity and X <= M are. Credits: for non-decreasing f the inequality is a known consequence of the Lorenz-order theory of inequality-accentuating transformations (J. Fellman, Econometrica 44 (1976) 823-824; U. Jakobsson, J. Public Econ. 5 (1976) 161-168; N. Kakwani, Econometrica 45 (1977) 719-727), so the inequality is not claimed as new. The note gives an elementary proof (chord slopes, a covariance step with an independent copy, square completion) that does not use monotonicity, and the equality case. Machine-checked in Lean 4 / Mathlib (Lean v4.33.1; axioms propext, Classical.choice and Quot.sound only): the finitely supported case for any concave f and any upper bound M, and the question's literal statement. Not formalized: the general case, the equality case and the remarks. Preliminary version: the mathematics was refereed by Fable (Anthropic) with all required fixes applied; the Lean files are not yet refereed. The text, code and Lean proofs were written by Claude Code agents directed by the author, who is responsible for the work. The question is quoted from MathOverflow (CC BY-SA 4.0).",
+  "license": "Apache-2.0",
+  "keywords": [
+    "inequality",
+    "concave function",
+    "coefficient of variation",
+    "Lorenz order",
+    "Lean 4",
+    "MathOverflow"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/476278",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.2307/1913450",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0047-2727(76)90066-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1911684",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
